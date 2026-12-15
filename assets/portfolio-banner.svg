@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="236" viewBox="0 0 900 236" role="img" aria-labelledby="title">
+  <title id="title">Arshia Sedghi — Software engineering and applied machine learning</title>
+  <defs>
+    <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#161C27"/><stop offset="1" stop-color="#242836"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#8090A7" opacity=".27"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="898" height="234" rx="20"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="898" height="234" rx="20" fill="url(#panel)" stroke="#404A5B" stroke-width="2"/>
+  <g clip-path="url(#frame)">
+    <path d="M578 236 714 0h186v236z" fill="#30394B" opacity=".33"/>
+    <path d="M614 236 751 0h149v236z" fill="url(#grid)"/>
+  </g>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <text x="52" y="68" fill="#F2B874" font-size="16" font-weight="650" letter-spacing="3">DEVELOPER PORTFOLIO</text>
+    <text x="49" y="133" fill="#F4F6FA" font-size="61" font-weight="700" letter-spacing="-2">Arshia Sedghi</text>
+    <text x="52" y="177" fill="#BCC8D9" font-size="23">Software Engineering · Applied ML</text>
+  </g>
+  <g fill="none" stroke="#71839D" stroke-width="2">
+    <path d="M702 144V84h65v60h-65l65-60 59 30v60h-59v-30m0 30 59-60"/>
+    <path d="M702 84l65 60 59 30" opacity=".55"/>
+  </g>
+  <g fill="#202738" stroke="#A2B0C7" stroke-width="2">
+    <circle cx="702" cy="84" r="5"/><circle cx="702" cy="144" r="5"/><circle cx="767" cy="84" r="5"/>
+    <circle cx="826" cy="114" r="5"/><circle cx="767" cy="174" r="5"/><circle cx="826" cy="174" r="5"/>
+  </g>
+  <circle cx="767" cy="144" r="6" fill="#F2B874"/>
+</svg>
