@@ -2,6 +2,11 @@
 
 <img src="./assets/hero.svg" width="900" alt="Ember Command profile banner" />
 
+<p>
+  I’m a Computer Engineering undergraduate at the University of Bonab.<br>
+  I build web applications with Python and Django, and I’m exploring applied machine learning.
+</p>
+
 <br><br>
 
 <img src="./assets/signal.svg" width="900" alt="Ember Command GitHub telemetry" />
