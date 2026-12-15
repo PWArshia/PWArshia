@@ -1,24 +1,6 @@
-<div align="center">
+<img src="./assets/profile-banner.svg" width="900" alt="Arshia Sedghi" />
 
-<img src="./assets/hero.svg" width="900" alt="Ember Command profile banner" />
+## Selected projects
 
-<br><br>
-
-<img src="./assets/signal.svg" width="900" alt="Ember Command GitHub telemetry" />
-
-<br><br>
-
-<a href="https://github.com/PWArshia"><img src="https://img.shields.io/badge/OPEN_GITHUB-ff8a1f?style=for-the-badge&logo=github&logoColor=fff4e6&labelColor=171012" alt="GitHub" /></a>
-
-
-<br>
-
-<sub><strong>EMBER COMMAND</strong> · original profile system · generated from GitHub public data</sub>
-
-</div>
-
----
-
-### Deploy this style
-
-Everything required to customize and install this profile is in [SETUP.md](./SETUP.md). The artwork is generated locally, uses no paid API, and does not depend on a third-party stats-card service.
+- [Machine learning notebooks](https://github.com/PWArshia/Ai) — supervised learning and clustering exercises.
+- [Java reservations and invoicing project](https://github.com/PWArshia/I.S) — coursework covering rooms, reservations, and invoices.
